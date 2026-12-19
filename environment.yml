@@ -12,3 +12,5 @@ dependencies:
   - seaborn
   - ipykernel
   - ipywidgets
+  - pre-commit
+  - nbstripout
