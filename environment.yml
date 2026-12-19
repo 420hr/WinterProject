@@ -1,0 +1,14 @@
+name: scrna
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - scanpy=1.11
+  - python-igraph
+  - leidenalg
+  - scikit-misc
+  - pandas
+  - matplotlib
+  - seaborn
+  - ipykernel
+  - ipywidgets
